@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>My Private Library</title>
+  <style>
+    body {
+      font-family: Arial;
+      background: #0f172a;
+      color: white;
+      padding: 30px;
+    }
+    input, button {
+      padding: 10px;
+      margin-top: 10px;
+    }
+    .content {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+
+<h2>🔒 Private Library Login</h2>
+
+<input type="password" id="password" placeholder="Enter password">
+<br>
+<button onclick="login()">Login</button>
+
+<div class="content" id="content">
+  <h1>📚 My Library</h1>
+
+  <h3>Manga</h3>
+  <ul>
+    <li><a href="manga/onepiece.html">One Piece</a></li>
+  </ul>
+
+  <h3>Novel</h3>
+  <ul>
+    <li><a href="novel/story1.html">My Secret Novel</a></li>
+  </ul>
+
+  <h3>Website Links</h3>
+  <ul>
+    <li><a href="https://example.com" target="_blank">Favorite Site</a></li>
+  </ul>
+</div>
+
+<script>
+  function login() {
+    const pw = document.getElementById("password").value;
+    if (pw === "indah123") {
+      document.getElementById("content").style.display = "block";
+    } else {
+      alert("Wrong password!");
+    }
+  }
+</script>
+
+</body>
+</html>
